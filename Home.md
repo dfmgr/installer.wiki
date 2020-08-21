@@ -4,6 +4,7 @@ The homepage for the [alacritty](https://github.com/dfmgr/alacritty) dotfiles re
 The homepage for the [asciinema](https://github.com/dfmgr/asciinema) dotfiles repo  
 The homepage for the [awesome](https://github.com/dfmgr/awesome) dotfiles repo  
 The homepage for the [bash](https://github.com/dfmgr/bash) dotfiles repo  
+The homepage for the [bashtop](https://github.com/dfmgr/bashtop) dotfiles repo  
 The homepage for the [bspwm](https://github.com/dfmgr/bspwm) dotfiles repo  
 The homepage for the [caja](https://github.com/dfmgr/caja) dotfiles repo  
 The homepage for the [castero](https://github.com/dfmgr/castero) dotfiles repo  
