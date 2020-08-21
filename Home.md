@@ -1,70 +1,70 @@
 ## Welcome to the dfmgr (Dotfiles) repo
 
-The homepage for [alacritty](https://github.com/dfmgr/alacritty)  
-The homepage for [asciinema](https://github.com/dfmgr/asciinema)  
-The homepage for [awesome](https://github.com/dfmgr/awesome)  
-The homepage for [bash](https://github.com/dfmgr/bash)  
-The homepage for [bspwm](https://github.com/dfmgr/bspwm)  
-The homepage for [caja](https://github.com/dfmgr/caja)  
-The homepage for [castero](https://github.com/dfmgr/castero)  
-The homepage for [chromium](https://github.com/dfmgr/chromium)  
-The homepage for [cmus](https://github.com/dfmgr/cmus)  
-The homepage for [cron](https://github.com/dfmgr/cron)  
-The homepage for [deadd](https://github.com/dfmgr/deadd)  
-The homepage for [dircolors](https://github.com/dfmgr/dircolors)  
-The homepage for [easytag](https://github.com/dfmgr/easytag)  
-The homepage for [emacs](https://github.com/dfmgr/emacs)  
-The homepage for [firefox](https://github.com/dfmgr/firefox)  
-The homepage for [fish](https://github.com/dfmgr/fish)  
-The homepage for [geany](https://github.com/dfmgr/geany)  
-The homepage for [git](https://github.com/dfmgr/git)  
-The homepage for [gtk-2.0](https://github.com/dfmgr/gtk-2.0)  
-The homepage for [gtk-3.0](https://github.com/dfmgr/gtk-3.0)  
-The homepage for [guake](https://github.com/dfmgr/guake)  
-The homepage for [htop](https://github.com/dfmgr/htop)  
-The homepage for [i3](https://github.com/dfmgr/i3)  
-The homepage for [jgmenu](https://github.com/dfmgr/jgmenu)  
-The homepage for [lemonbar](https://github.com/dfmgr/lemonbar)  
-The homepage for [misc](https://github.com/dfmgr/misc)  
-The homepage for [mpd](https://github.com/dfmgr/mpd)  
-The homepage for [mutt](https://github.com/dfmgr/mutt)  
-The homepage for [nano](https://github.com/dfmgr/nano)  
-The homepage for [neofetch](https://github.com/dfmgr/neofetch)  
-The homepage for [neovim](https://github.com/dfmgr/neovim)  
-The homepage for [newsboat](https://github.com/dfmgr/newsboat)  
-The homepage for [nitrogen](https://github.com/dfmgr/nitrogen)  
-The homepage for [openbox](https://github.com/dfmgr/openbox)  
-The homepage for [pianobar](https://github.com/dfmgr/pianobar)  
-The homepage for [picard](https://github.com/dfmgr/picard)  
-The homepage for [polybar](https://github.com/dfmgr/polybar)  
-The homepage for [qterminal](https://github.com/dfmgr/qterminal)  
-The homepage for [qtile](https://github.com/dfmgr/qtile)  
-The homepage for [ranger](https://github.com/dfmgr/ranger)  
-The homepage for [remmina](https://github.com/dfmgr/remmina)  
-The homepage for [rofi](https://github.com/dfmgr/rofi)  
-The homepage for [sakura](https://github.com/dfmgr/sakura)  
-The homepage for [screen](https://github.com/dfmgr/screen)  
-The homepage for [smplayer](https://github.com/dfmgr/smplayer)  
-The homepage for [smtube](https://github.com/dfmgr/smtube)  
-The homepage for [sway](https://github.com/dfmgr/sway)  
-The homepage for [sxhkd](https://github.com/dfmgr/sxhkd)  
-The homepage for [terminology](https://github.com/dfmgr/terminology)  
-The homepage for [termite](https://github.com/dfmgr/termite)  
-The homepage for [Thunar](https://github.com/dfmgr/Thunar)  
-The homepage for [tig](https://github.com/dfmgr/tig)  
-The homepage for [tint2](https://github.com/dfmgr/tint2)  
-The homepage for [tmux](https://github.com/dfmgr/tmux)  
-The homepage for [tor](https://github.com/dfmgr/tor)  
-The homepage for [transmission](https://github.com/dfmgr/transmission)  
-The homepage for [variety](https://github.com/dfmgr/variety)  
-The homepage for [vifm](https://github.com/dfmgr/vifm)  
-The homepage for [vim](https://github.com/dfmgr/vim)  
-The homepage for [volumeicon](https://github.com/dfmgr/volumeicon)  
-The homepage for [xfce4](https://github.com/dfmgr/xfce4)  
-The homepage for [xfce4-terminal](https://github.com/dfmgr/xfce4-terminal)  
-The homepage for [xmonad](https://github.com/dfmgr/xmonad)  
-The homepage for [youtube-dl](https://github.com/dfmgr/youtube-dl)  
-The homepage for [youtube-viewer](https://github.com/dfmgr/youtube-viewer)  
-The homepage for [ytmdl](https://github.com/dfmgr/ytmdl)  
-The homepage for [zsh](https://github.com/dfmgr/zsh)  
-
+The homepage for the [alacritty](https://github.com/dfmgr/alacritty) dotfiles repo  
+The homepage for the [asciinema](https://github.com/dfmgr/asciinema) dotfiles repo  
+The homepage for the [awesome](https://github.com/dfmgr/awesome) dotfiles repo  
+The homepage for the [bash](https://github.com/dfmgr/bash) dotfiles repo  
+The homepage for the [bspwm](https://github.com/dfmgr/bspwm) dotfiles repo  
+The homepage for the [caja](https://github.com/dfmgr/caja) dotfiles repo  
+The homepage for the [castero](https://github.com/dfmgr/castero) dotfiles repo  
+The homepage for the [chromium](https://github.com/dfmgr/chromium) dotfiles repo  
+The homepage for the [cmus](https://github.com/dfmgr/cmus) dotfiles repo  
+The homepage for the [cron](https://github.com/dfmgr/cron) dotfiles repo  
+The homepage for the [deadd](https://github.com/dfmgr/deadd) dotfiles repo  
+The homepage for the [dircolors](https://github.com/dfmgr/dircolors) dotfiles repo  
+The homepage for the [easytag](https://github.com/dfmgr/easytag) dotfiles repo  
+The homepage for the [emacs](https://github.com/dfmgr/emacs) dotfiles repo  
+The homepage for the [firefox](https://github.com/dfmgr/firefox) dotfiles repo  
+The homepage for the [fish](https://github.com/dfmgr/fish) dotfiles repo  
+The homepage for the [geany](https://github.com/dfmgr/geany) dotfiles repo  
+The homepage for the [git](https://github.com/dfmgr/git) dotfiles repo  
+The homepage for the [gtk-2.0](https://github.com/dfmgr/gtk-2.0) dotfiles repo  
+The homepage for the [gtk-3.0](https://github.com/dfmgr/gtk-3.0) dotfiles repo  
+The homepage for the [guake](https://github.com/dfmgr/guake) dotfiles repo  
+The homepage for the [htop](https://github.com/dfmgr/htop) dotfiles repo  
+The homepage for the [i3](https://github.com/dfmgr/i3) dotfiles repo  
+The homepage for the [jgmenu](https://github.com/dfmgr/jgmenu) dotfiles repo  
+The homepage for the [lemonbar](https://github.com/dfmgr/lemonbar) dotfiles repo  
+The homepage for the [lf](https://github.com/dfmgr/lf) dotfiles repo  
+The homepage for the [misc](https://github.com/dfmgr/misc) dotfiles repo  
+The homepage for the [mpd](https://github.com/dfmgr/mpd) dotfiles repo  
+The homepage for the [mutt](https://github.com/dfmgr/mutt) dotfiles repo  
+The homepage for the [nano](https://github.com/dfmgr/nano) dotfiles repo  
+The homepage for the [neofetch](https://github.com/dfmgr/neofetch) dotfiles repo  
+The homepage for the [neovim](https://github.com/dfmgr/neovim) dotfiles repo  
+The homepage for the [newsboat](https://github.com/dfmgr/newsboat) dotfiles repo  
+The homepage for the [nitrogen](https://github.com/dfmgr/nitrogen) dotfiles repo  
+The homepage for the [openbox](https://github.com/dfmgr/openbox) dotfiles repo  
+The homepage for the [pianobar](https://github.com/dfmgr/pianobar) dotfiles repo  
+The homepage for the [picard](https://github.com/dfmgr/picard) dotfiles repo  
+The homepage for the [polybar](https://github.com/dfmgr/polybar) dotfiles repo  
+The homepage for the [qterminal](https://github.com/dfmgr/qterminal) dotfiles repo  
+The homepage for the [qtile](https://github.com/dfmgr/qtile) dotfiles repo  
+The homepage for the [ranger](https://github.com/dfmgr/ranger) dotfiles repo  
+The homepage for the [remmina](https://github.com/dfmgr/remmina) dotfiles repo  
+The homepage for the [rofi](https://github.com/dfmgr/rofi) dotfiles repo  
+The homepage for the [sakura](https://github.com/dfmgr/sakura) dotfiles repo  
+The homepage for the [screen](https://github.com/dfmgr/screen) dotfiles repo  
+The homepage for the [smplayer](https://github.com/dfmgr/smplayer) dotfiles repo  
+The homepage for the [smtube](https://github.com/dfmgr/smtube) dotfiles repo  
+The homepage for the [sway](https://github.com/dfmgr/sway) dotfiles repo  
+The homepage for the [sxhkd](https://github.com/dfmgr/sxhkd) dotfiles repo  
+The homepage for the [terminology](https://github.com/dfmgr/terminology) dotfiles repo  
+The homepage for the [termite](https://github.com/dfmgr/termite) dotfiles repo  
+The homepage for the [Thunar](https://github.com/dfmgr/Thunar) dotfiles repo  
+The homepage for the [tig](https://github.com/dfmgr/tig) dotfiles repo  
+The homepage for the [tint2](https://github.com/dfmgr/tint2) dotfiles repo  
+The homepage for the [tmux](https://github.com/dfmgr/tmux) dotfiles repo  
+The homepage for the [transmission](https://github.com/dfmgr/transmission) dotfiles repo  
+The homepage for the [variety](https://github.com/dfmgr/variety) dotfiles repo  
+The homepage for the [vifm](https://github.com/dfmgr/vifm) dotfiles repo  
+The homepage for the [vim](https://github.com/dfmgr/vim) dotfiles repo  
+The homepage for the [volumeicon](https://github.com/dfmgr/volumeicon) dotfiles repo  
+The homepage for the [xfce4](https://github.com/dfmgr/xfce4) dotfiles repo  
+The homepage for the [xfce4-terminal](https://github.com/dfmgr/xfce4-terminal) dotfiles repo  
+The homepage for the [xmonad](https://github.com/dfmgr/xmonad) dotfiles repo  
+The homepage for the [youtube-dl](https://github.com/dfmgr/youtube-dl) dotfiles repo  
+The homepage for the [youtube-viewer](https://github.com/dfmgr/youtube-viewer) dotfiles repo  
+The homepage for the [ytmdl](https://github.com/dfmgr/ytmdl) dotfiles repo  
+The homepage for the [zsh](https://github.com/dfmgr/zsh) dotfiles repo  
+  
