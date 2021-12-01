@@ -45,7 +45,6 @@
 [screen](screen)  
 [smplayer](smplayer)  
 [smtube](smtube)  
-[sway](sway)  
 [sxhkd](sxhkd)  
 [terminology](terminology)  
 [termite](termite)  
